@@ -1,1 +1,1 @@
-# Gitlab-ce-dockerized-
+# Gitlab-ce Dockerized
