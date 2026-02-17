@@ -1,6 +1,6 @@
 # Gitlab‑ce Dockerized
 
-> Self‑hosted GitLab stack (CE) packaged with Docker Compose for fast local or small‑scale deployments.
+> Self‑hosted GitLab stack (CE) packaged with Docker Compose for fast local or medium‑scale deployments.
 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/amintoorchi/Gitlab-ce-dockerized/actions) [![License](https://img.shields.io/badge/license--check-lightgrey)](LICENSE) [![Version](https://img.shields.io/badge/version-stable-orange)]()
 
